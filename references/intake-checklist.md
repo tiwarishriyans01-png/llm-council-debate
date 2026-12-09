@@ -31,7 +31,8 @@ For each item, mark it **known**, **unknown** or **not relevant to this decision
 ## How to ask well
 
 - Ask the most decision-changing questions first.
-- One short batch, usually 3 to 5 questions. A second batch only if the answers opened something important.
+- Intake stops for the user at most twice: one short batch of usually 3 to 5 questions that ends with the open question (item 12), then the read-back, which may carry up to 2 follow-up questions if the answers opened something important.
+- Don't ask the user for public facts you can look up (market rates, rules, prices). Look them up and put them in the brief with their source.
 - Offer likely answers as options where possible; the user can always type their own.
 - "Not sure" and "skip" are fine answers. Record them as assumptions.
 - Never re-ask something already answered in the conversation, in context files, or declined by the user.

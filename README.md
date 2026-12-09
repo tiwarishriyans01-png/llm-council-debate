@@ -17,6 +17,7 @@ Round 1 ────────── 5 advisors answer in parallel, can't see 
    │
    ▼
 Round 2 ────────── answers shuffled to A–E, each advisor critiques + ranks them → leaderboard
+   │               (order rotated per reviewer, self-votes left out)
    │
    ▼
 Gap check ──────── anything decision-critical still unknown? asks you
@@ -68,9 +69,11 @@ Restart Claude Code.
 council this: should I take the job in Melbourne or stay where I am?
 ```
 
-Other triggers: "run the council", "debate this", "pressure-test this", "I'm torn between…".
+Other phrases that start it: "run the council", "war room this", "pressure-test this", "stress-test this", or "debate this" about a decision.
 
-A run uses about 16 sub-agents and takes a few minutes, so save it for decisions that matter. Say "no questions, just run it" to skip the intake interview.
+If you're weighing a decision without asking for the council ("should I X or Y", "I'm torn between…"), Claude offers to run it and waits for a yes, rather than starting a long run you didn't ask for.
+
+A run uses 16 sub-agents (18 with the extra exchange) and takes a few minutes, so save it for decisions that matter. It stops to ask you questions at most four times. Say "no questions, just run it" to skip the intake interview.
 
 ## Files
 
